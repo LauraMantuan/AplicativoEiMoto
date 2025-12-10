@@ -1,0 +1,165 @@
+*{
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+:root{
+    --roxo_claro: #cb6ce6;
+    --roxo_escuro: #8d0b9b;
+    --branco: #fff;
+    --cinza: #edf2fb;
+    --cinza-escuro: #aeaeae;
+    --amarelo: #ffde59;
+    }
+
+body, html{
+    background-color:  var(--roxo_escuro);
+    height: 100vh;
+    width: 100vw;
+}
+
+main{
+    position: relative;
+    height: 100vh;
+    width: 100vw;
+}
+
+#login{
+    background-color: var(--branco);
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 330px;
+    height: 350px;
+    border-radius: 20px;
+    box-shadow: -1px 3px 20px 20px var(--roxo_claro);
+    transition: width 0.3s, height .3s;
+    transform: translate(-50%,-50%);
+}
+
+#formulario{
+    display: block;
+    padding: 10px;
+}
+
+h1{
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+p{
+    font-size: 0.8rem;
+}
+
+.campo{
+    background-color: var(--amarelo);
+    display: block;
+    width: 100%;
+    height: 50px;
+    border-radius: 10px;
+    margin: 8px 0px;
+}
+
+.campo > label{
+    display: none;
+}
+
+.campo > i {
+    color: aliceblue;
+    background-color: var(--roxo_escuro);
+    font-size: 1.2rem;
+    width: 40px;
+    padding: 5px;
+    border-radius: 10px;
+    }
+.campo > input{
+    background-color: var(--roxo_claro);
+    font-size: 1em;
+    width: calc(100% - 45px);
+    height: 100%;
+    border: none;
+    border-radius: 8px;
+    padding: 4px;
+    border-color: var(--roxo_escuro);
+}
+
+.campo > label{
+    display: none;
+}
+
+.entrar{
+    width: 100%;
+    height: 40px;
+    display: block;
+    background-color: var(--amarelo);
+    color: var(--roxo_escuro);
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 1.0rem;
+    font-weight: bold;
+    text-align: center;
+    text-decoration: none;
+    border:2px solid var(--roxo_escuro);
+}
+
+.entrar:hover{
+    transition: 0.3s;
+    background-color: var(--roxo_claro);
+    color: var(--branco);
+    outline: none;
+    
+}
+
+.botao{
+    background-color: var(--branco);
+    display: block;
+    width: 100%;
+    height: 40px;
+    border-radius: 8px;
+    border: 2px solid var(--roxo_escuro);
+    margin-top: 4px;
+    color: var(--roxo_escuro);
+    text-align: center;
+    text-decoration: none;
+    font-size: 1.0rem;
+    font-weight: bold;
+    padding: 5px;
+
+}
+
+.botao:hover{
+    background-color: var(--amarelo);
+    transition: 0.3s;
+}
+
+.botao > i{
+    font-size: 1.1rem;
+}
+
+@media (min-width: 768px){
+    #login{
+        width: 500px;
+        height: 400px;
+    }
+
+    p{
+        font-size: 1.2rem;
+    }
+}
+
+@media (min-width: 1200px){
+    #login{
+        width: 650px;
+        height: 500px;
+    }
+
+    h1{
+        font-size: 2.5rem;
+    }
+    p{
+        font-size: 1.3rem;   
+    }
+   
+}

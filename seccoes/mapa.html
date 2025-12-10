@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles/reset.css" />
+    <link rel="stylesheet" href="/styles/stylemapa.css" /> <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <title>EiMoto</title>
+  </head>
+  <body>
+    <div id="aplicativo">
+      <header id="cabecalho">
+       <a href="/seccoes/app.html"
+          ><i class="fa-solid fa-arrow-down" id="voltar"></i
+        ></a>
+        <h1 id="titulo">Mapa em Tempo Real</h1>
+      </header>
+
+      <main id="corpo">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d10437.377487940914!2d-48.77041817684174!3d-22.34720144095646!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1spt-BR!2sbr!4v1764696119237!5m2!1spt-BR!2sbr"
+          width="300"
+          height="225"
+          style="border: 0"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+        <div id="corpo-distancia">
+          <h2 id="corpo-distancia__perto">
+            <i class="fa-solid fa-arrows-split-up-and-left"></i> 0.3Km
+          </h2>
+          <p>Perto de mim</p>
+        </div>
+        <div id="corpo-estimativa">
+            <h2 id="estimativa">Estimativa de tempo</h2>
+            <ul id="corpo-estimativa__lista">
+              <li class="corpo-estimativa-lista__itens">
+                <h3>Parada A</h3>
+                <p>1 min</p>
+              </li>
+              <li class="corpo-estimativa-lista__itens">
+                <h3>Parada B</h3>
+                <p>15 min</p>
+              </li>
+              <li class="corpo-estimativa-lista__itens">
+                <h3>Parada C</h3>
+                <p>23 min</p>
+              </li>
+            </ul>
+        </div>
+        <a href="#">Definir Rota ao Ponto de ônibus</a>
+      </main>
+    </div>
+  </body>
+</html>
